@@ -167,7 +167,7 @@
       </button>
 
       <div id="roomBadge" class="hidden items-center gap-2 bg-rubi border-2 border-rubor/60 px-3 py-1 rounded-full shadow-md">
-        <span id="badgeLabel" class="text-xs text-rubor font-bold uppercase">NIP:</span>
+        <span class="text-xs text-rubor font-bold uppercase">NIP:</span>
         <span id="headerPin" class="font-kahoot text-base sm:text-lg text-white tracking-widest font-bold">------</span>
       </div>
     </div>
@@ -178,7 +178,7 @@
     <div class="w-full max-w-xl">
 
       <!-- VISTA 1: INICIO (Estilo Kahoot) -->
-      <section id="viewHome" class="card-festive rounded-3xl p-6 sm:p-10 text-center space-y-6">
+      <section id="viewHome" class="card-festive rounded-3xl p-6 sm:p-10 text-center space-y-7">
         <div class="space-y-2">
           <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-rubor text-rubi text-4xl shadow-lg border-4 border-cereza mb-2">
             🎅
@@ -187,24 +187,19 @@
             ¡Intercambio Secreto!
           </h2>
           <p class="text-menta text-sm sm:text-base max-w-md mx-auto">
-            Juega cada quien desde su celular con un NIP de 6 números, o pásense un solo teléfono entre todos.
+            Crea una sala con NIP de 6 números o únete con tus amigos y familia para descubrir a quién le darás regalo.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 gap-4 pt-1">
-          <button onclick="createRoom()" class="btn-kahoot btn-cereza w-full py-4 sm:py-5 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-3 cursor-pointer">
+        <div class="grid grid-cols-1 gap-4 pt-2">
+          <button onclick="createRoom()" class="btn-kahoot btn-cereza w-full py-5 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-3 cursor-pointer">
             <span class="text-2xl">🎁</span>
             <span>Crear un intercambio</span>
           </button>
 
-          <button onclick="showJoinPin()" class="btn-kahoot btn-abeto w-full py-4 sm:py-5 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-3 cursor-pointer">
+          <button onclick="showJoinPin()" class="btn-kahoot btn-abeto w-full py-5 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-3 cursor-pointer">
             <span class="text-2xl">🎟️</span>
             <span>Unirse a intercambio</span>
-          </button>
-
-          <button onclick="openSinglePhoneSetup()" class="btn-kahoot btn-rubor w-full py-4 sm:py-5 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-3 cursor-pointer">
-            <span class="text-2xl">📱</span>
-            <span>Un solo teléfono</span>
           </button>
         </div>
 
@@ -228,7 +223,7 @@
         </div>
       </section>
 
-      <!-- VISTA 2: REGISTRO DE PERFIL MULTI-DISPOSITIVO (Foto y    Nombre) -->
+      <!-- VISTA 2: REGISTRO DE PERFIL (Foto y Nombre) -->
       <section id="viewProfile" class="hidden card-festive rounded-3xl p-6 sm:p-8 space-y-6">
         <div class="text-center space-y-1">
           <span class="inline-block bg-rubi text-rubor text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
@@ -248,7 +243,7 @@
             <label for="photoUpload" class="absolute -bottom-1 -right-1 bg-cereza hover:bg-rubi text-white p-2.5 rounded-full shadow-lg border-2 border-rubor cursor-pointer transition-transform hover:scale-110" title="Subir foto">
               📷
             </label>
-            <input id="photoUpload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 'multi')" />
+            <input id="photoUpload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
           </div>
 
           <div class="flex flex-wrap items-center justify-center gap-2">
@@ -260,5 +255,626 @@
 
           <!-- Avatares rápidos -->
           <div class="flex gap-2 justify-center flex-wrap">
-            <button type="button" onclick="selectPresetAvatar('🎅', 'multi')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🎅</button>
-            <button type="button" onclick="selectPresetAvatar('🤶', 'multi')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor
+            <button type="button" onclick="selectPresetAvatar('🎅')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🎅</button>
+            <button type="button" onclick="selectPresetAvatar('🤶')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🤶</button>
+            <button type="button" onclick="selectPresetAvatar('🦌')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🦌</button>
+            <button type="button" onclick="selectPresetAvatar('⛄')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">⛄</button>
+            <button type="button" onclick="selectPresetAvatar('🧝')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🧝</button>
+            <button type="button" onclick="selectPresetAvatar('🍪')" class="w-10 h-10 rounded-full bg-bosque border-2 border-abeto hover:border-rubor text-xl flex items-center justify-center transition">🍪</button>
+          </div>
+        </div>
+
+        <!-- Nombre -->
+        <div class="space-y-2">
+          <label for="playerNameInput" class="block font-kahoot text-lg text-rubor">Tu Nombre o Apodo</label>
+          <input
+            id="playerNameInput"
+            type="text"
+            maxlength="24"
+            placeholder="Ej. Valeria"
+            class="w-full bg-menta text-bosque font-kahoot text-xl font-bold py-3.5 px-4 rounded-xl border-4 border-abeto focus:border-cereza focus:outline-none placeholder:text-bosque/45"
+          />
+          <p id="profileError" class="text-rubor text-sm font-bold hidden"></p>
+        </div>
+
+        <button onclick="submitReady()" class="btn-kahoot btn-cereza w-full py-4 px-6 rounded-2xl font-kahoot text-2xl font-bold tracking-wide flex items-center justify-center gap-2 cursor-pointer">
+          <span>✅</span>
+          <span>¡Estoy listo!</span>
+        </button>
+      </section>
+
+      <!-- VISTA 3: SALA DE ESPERA EN VIVO (Lobby estilo Kahoot) -->
+      <section id="viewLobby" class="hidden card-festive rounded-3xl p-6 sm:p-8 space-y-6">
+        <!-- Banner del NIP para compartir -->
+        <div class="bg-rubi rounded-2xl p-4 sm:p-5 border-2 border-rubor/70 text-center space-y-2 shadow-inner">
+          <p class="text-xs sm:text-sm uppercase tracking-widest text-rubor font-bold">Comparte este NIP para que se unan</p>
+          <div class="flex items-center justify-center gap-3">
+            <span id="lobbyPinDisplay" class="font-kahoot text-4xl sm:text-5xl text-white font-black tracking-[0.2em]">000000</span>
+            <button onclick="copyPin()" id="copyBtn" class="bg-rubor hover:bg-white text-rubi font-kahoot font-bold text-sm px-3 py-2 rounded-xl shadow transition cursor-pointer">
+              📋 Copiar
+            </button>
+          </div>
+        </div>
+
+        <!-- Estado de participantes -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-kahoot text-xl text-rubor font-bold">
+              Participantes listos (<span id="readyCount">0</span>)
+            </h3>
+            <span class="text-xs bg-abeto/40 text-menta px-3 py-1 rounded-full font-semibold animate-pulse">
+              ● En vivo
+            </span>
+          </div>
+
+          <div id="participantsGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3 max-h-72 overflow-y-auto pr-1">
+            <!-- Tarjetas de participantes -->
+          </div>
+        </div>
+
+        <!-- Controles del sorteo -->
+        <div class="pt-3 border-t-2 border-abeto/40 space-y-3 text-center">
+          <p id="lobbyHint" class="text-xs sm:text-sm text-menta/90">
+            Cuando todos hayan entrado y pulsado <strong>"¡Estoy listo!"</strong>, inicien el sorteo.
+          </p>
+
+          <button id="startDrawBtn" onclick="startExchangeDraw()" class="btn-kahoot btn-cereza w-full py-4 px-6 rounded-2xl font-kahoot text-xl sm:text-2xl font-bold tracking-wide flex items-center justify-center gap-2 cursor-pointer">
+            <span>🎲</span>
+            <span>¡Sortear Intercambio Ahora!</span>
+          </button>
+
+          <p id="drawError" class="text-rubor text-sm font-bold hidden"></p>
+        </div>
+      </section>
+
+      <!-- VISTA 4: RESULTADO DEL INTERCAMBIO (Revelación) -->
+      <section id="viewResult" class="hidden card-festive rounded-3xl p-6 sm:p-9 text-center space-y-6">
+        <div class="space-y-1">
+          <p class="text-sm uppercase tracking-widest text-menta font-bold">
+            Hola, <span id="myResultName" class="text-rubor underline"></span> 🎄
+          </p>
+          <h2 class="font-festive text-2xl sm:text-3xl text-rubor font-black">
+            Te tocó darle regalo a:
+          </h2>
+        </div>
+
+        <!-- Caja misteriosa antes de abrir -->
+        <div id="giftBoxCover" onclick="revealTarget()" class="cursor-pointer bg-rubi border-4 border-rubor rounded-3xl p-8 max-w-xs mx-auto shadow-2xl gift-wiggle space-y-3">
+          <div class="text-7xl">🎁</div>
+          <p class="font-kahoot text-xl text-white font-bold">Toca el regalo para abrir</p>
+          <p class="text-xs text-rubor">¡Asegúrate de que nadie mire tu pantalla!</p>
+        </div>
+
+        <!-- Persona asignada (revelada) -->
+        <div id="targetRevealCard" class="hidden bg-menta text-bosque border-4 border-cereza rounded-3xl p-6 max-w-sm mx-auto shadow-2xl space-y-4 transform transition-all">
+          <div class="w-36 h-36 sm:w-44 sm:h-44 mx-auto rounded-full bg-rubor border-4 border-rubi shadow-lg overflow-hidden flex items-center justify-center text-7xl">
+            <span id="targetEmoji">🎅</span>
+            <img id="targetImg" src="" alt="Tu amigo secreto" class="hidden w-full h-full object-cover" />
+          </div>
+
+          <div>
+            <span class="inline-block bg-cereza text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-1">
+              Tu Amigo Secreto
+            </span>
+            <h3 id="targetName" class="font-kahoot text-3xl sm:text-4xl font-black text-rubi break-words">
+              Nombre
+            </h3>
+          </div>
+
+          <p class="text-xs text-bosque/80 font-semibold">
+            🤫 ¡Guarda el secreto hasta el día del intercambio!
+          </p>
+        </div>
+
+        <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center">
+          <button onclick="toggleHideTarget()" id="toggleSecretBtn" class="hidden btn-kahoot btn-abeto py-3 px-5 rounded-xl font-kahoot text-base font-bold cursor-pointer">
+            🙈 Ocultar pantalla
+          </button>
+          <button onclick="goHome()" class="btn-kahoot btn-rubor py-3 px-5 rounded-xl font-kahoot text-base font-bold cursor-pointer">
+            🏠 Volver al inicio
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="text-center py-4 px-4 text-xs text-menta/60 relative z-10">
+    Paleta <span class="text-rubor font-semibold">Cereza y Pino</span> • Hecho para compartir alegría navideña ❄️
+  </footer>
+
+  <!-- Sincronización en tiempo real mediante Firebase Realtime Database -->
+  <script>
+    // =========================================================================
+    // CONFIGURACIÓN DE SINCRONIZACIÓN MULTIJUGADOR EN TIEMPO REAL
+    // =========================================================================
+    const DB_BASE_URL = "https://intercambio-valeria-default-rtdb.firebaseio.com/rooms";
+
+    let currentPin = null;
+    let myPlayerId = localStorage.getItem('cp_player_id') || ('usr_' + Math.random().toString(36).substring(2, 10));
+    localStorage.setItem('cp_player_id', myPlayerId);
+
+    let selectedAvatar = { type: 'emoji', value: '🎄' };
+    let pollInterval = null;
+    let currentRoomData = null;
+    let isRevealed = false;
+    let useLocalFallback = false;
+
+    // Generar copos de nieve decorativos
+    function initSnow() {
+      const flakes = ['❄', '❅', '❆', '•'];
+      for (let i = 0; i < 22; i++) {
+        const el = document.createElement('div');
+        el.className = 'snowflake';
+        el.textContent = flakes[i % flakes.length];
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.fontSize = (Math.random() * 14 + 10) + 'px';
+        el.style.animationDuration = (Math.random() * 8 + 7) + 's';
+        el.style.animationDelay = (Math.random() * 5) + 's';
+        document.body.appendChild(el);
+      }
+    }
+    initSnow();
+
+    // Sonido festivo ligero con Web Audio API (sin archivos externos)
+    function playFestiveChime() {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const notes = [523.25, 659.25, 783.99, 1046.50]; // Do, Mi, Sol, Do alto
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(freq, ctx.currentTime + idx * 0.11);
+          gain.gain.setValueAtTime(0.15, ctx.currentTime + idx * 0.11);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.11 + 0.45);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + idx * 0.11);
+          osc.stop(ctx.currentTime + idx * 0.11 + 0.46);
+        });
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // CAPA DE DATOS (Nube en tiempo real + respaldo LocalStorage/BroadcastChannel)
+    // =========================================================================
+    const bc = ('BroadcastChannel' in window) ? new BroadcastChannel('cereza_pino_sync') : null;
+    if (bc) {
+      bc.onmessage = (ev) => {
+        if (ev.data && ev.data.pin === currentPin) {
+          syncRoomState();
+        }
+      };
+    }
+
+    async function dbGetRoom(pin) {
+      if (!useLocalFallback) {
+        try {
+          const res = await fetch(`${DB_BASE_URL}/${pin}.json`);
+          if (res.ok) {
+            return await res.json();
+          }
+          useLocalFallback = true;
+        } catch (err) {
+          useLocalFallback = true;
+        }
+      }
+      const raw = localStorage.getItem(`cp_room_${pin}`);
+      return raw ? JSON.parse(raw) : null;
+    }
+
+    async function dbSaveRoom(pin, data) {
+      localStorage.setItem(`cp_room_${pin}`, JSON.stringify(data));
+      if (bc) bc.postMessage({ pin });
+
+      if (!useLocalFallback) {
+        try {
+          const res = await fetch(`${DB_BASE_URL}/${pin}.json`, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) useLocalFallback = true;
+        } catch (err) {
+          useLocalFallback = true;
+        }
+      }
+    }
+
+    async function dbPatchRoom(pin, path, partialData) {
+      // Actualiza localmente primero
+      const localRoom = await dbGetRoom(pin);
+      if (localRoom) {
+        if (path === 'players/' + myPlayerId) {
+          localRoom.players = localRoom.players || {};
+          localRoom.players[myPlayerId] = partialData;
+        } else if (path === 'draw') {
+          localRoom.status = 'drawn';
+          localRoom.assignments = partialData;
+        }
+        localStorage.setItem(`cp_room_${pin}`, JSON.stringify(localRoom));
+        if (bc) bc.postMessage({ pin });
+      }
+
+      if (!useLocalFallback) {
+        try {
+          if (path === 'draw') {
+            await fetch(`${DB_BASE_URL}/${pin}.json`, {
+              method: 'PATCH',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ status: 'drawn', assignments: partialData })
+            });
+          } else {
+            await fetch(`${DB_BASE_URL}/${pin}/${path}.json`, {
+              method: 'PUT',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(partialData)
+            });
+          }
+        } catch (err) {
+          useLocalFallback = true;
+        }
+      }
+    }
+
+    // =========================================================================
+    // NAVEGACIÓN ENTRE PANTALLAS
+    // =========================================================================
+    function switchView(viewId) {
+      ['viewHome', 'viewProfile', 'viewLobby', 'viewResult'].forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+      });
+      document.getElementById(viewId).classList.remove('hidden');
+
+      const badge = document.getElementById('roomBadge');
+      if (currentPin && viewId !== 'viewHome') {
+        badge.classList.remove('hidden');
+        badge.classList.add('flex');
+        document.getElementById('headerPin').textContent = currentPin;
+      } else {
+        badge.classList.add('hidden');
+        badge.classList.remove('flex');
+      }
+    }
+
+    function goHome() {
+      if (pollInterval) clearInterval(pollInterval);
+      currentPin = null;
+      currentRoomData = null;
+      isRevealed = false;
+      document.getElementById('pinError').classList.add('hidden');
+      document.getElementById('joinPinBox').classList.add('hidden');
+      switchView('viewHome');
+    }
+
+    function showJoinPin() {
+      const box = document.getElementById('joinPinBox');
+      box.classList.remove('hidden');
+      document.getElementById('pinInput').focus();
+    }
+
+    // =========================================================================
+    // CREAR O UNIRSE A UN INTERCAMBIO
+    // =========================================================================
+    async function createRoom() {
+      // Genera NIP único de 6 dígitos (entre 100000 y 999999)
+      const pin = Math.floor(100000 + Math.random() * 900000).toString();
+      const newRoom = {
+        pin: pin,
+        hostId: myPlayerId,
+        status: 'waiting',
+        createdAt: Date.now(),
+        players: {},
+        assignments: {}
+      };
+
+      await dbSaveRoom(pin, newRoom);
+      currentPin = pin;
+      playFestiveChime();
+      openProfileSetup();
+    }
+
+    async function joinRoomWithPin() {
+      const rawPin = document.getElementById('pinInput').value.replace(/\D/g, '');
+      const errorEl = document.getElementById('pinError');
+
+      if (rawPin.length !== 6) {
+        errorEl.textContent = '⚠️ El NIP debe tener exactamente 6 números.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      errorEl.classList.add('hidden');
+      const room = await dbGetRoom(rawPin);
+
+      if (!room) {
+        errorEl.textContent = '❌ No encontramos ningún intercambio con ese NIP. Verifica los 6 números.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      currentPin = rawPin;
+      currentRoomData = room;
+
+      // Si el usuario ya estaba registrado en esta sala y ya se hizo el sorteo, mostrar su resultado
+      if (room.status === 'drawn' && room.assignments && room.assignments[myPlayerId]) {
+        showResultScreen(room);
+        return;
+      }
+
+      if (room.status === 'drawn') {
+        errorEl.textContent = '🎁 Este intercambio ya realizó su sorteo y está cerrado.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      playFestiveChime();
+      openProfileSetup();
+    }
+
+    function openProfileSetup() {
+      document.getElementById('profilePinLabel').textContent = currentPin;
+      document.getElementById('profileError').classList.add('hidden');
+      switchView('viewProfile');
+    }
+
+    // =========================================================================
+    // MANEJO DE FOTO (COMPRESIÓN AUTOMÁTICA) Y AVATARES
+    // =========================================================================
+    function selectPresetAvatar(emoji) {
+      selectedAvatar = { type: 'emoji', value: emoji };
+      document.getElementById('avatarEmoji').textContent = emoji;
+      document.getElementById('avatarEmoji').classList.remove('hidden');
+      document.getElementById('avatarImg').classList.add('hidden');
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = new Image();
+        img.onload = function() {
+          // Redimensionar y comprimir la foto a 220x220px JPEG para sincronización rápida
+          const canvas = document.createElement('canvas');
+          const size = 220;
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext('2d');
+
+          // Recorte cuadrado centrado (cover)
+          const minSide = Math.min(img.width, img.height);
+          const sx = (img.width - minSide) / 2;
+          const sy = (img.height - minSide) / 2;
+
+          ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+          const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.72);
+
+          selectedAvatar = { type: 'image', value: compressedDataUrl };
+          const avatarImg = document.getElementById('avatarImg');
+          avatarImg.src = compressedDataUrl;
+          avatarImg.classList.remove('hidden');
+          document.getElementById('avatarEmoji').classList.add('hidden');
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // =========================================================================
+    // BOTÓN "¡ESTOY LISTO!" Y SALA DE ESPERA
+    // =========================================================================
+    async function submitReady() {
+      const name = document.getElementById('playerNameInput').value.trim();
+      const errEl = document.getElementById('profileError');
+
+      if (!name) {
+        errEl.textContent = '⚠️ Por favor escribe tu nombre antes de continuar.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      errEl.classList.add('hidden');
+
+      const playerObj = {
+        id: myPlayerId,
+        name: name,
+        avatar: selectedAvatar,
+        ready: true,
+        joinedAt: Date.now()
+      };
+
+      await dbPatchRoom(currentPin, `players/${myPlayerId}`, playerObj);
+      playFestiveChime();
+      enterLobby();
+    }
+
+    function enterLobby() {
+      document.getElementById('lobbyPinDisplay').textContent = currentPin;
+      document.getElementById('drawError').classList.add('hidden');
+      switchView('viewLobby');
+      syncRoomState();
+
+      if (pollInterval) clearInterval(pollInterval);
+      pollInterval = setInterval(syncRoomState, 2000);
+    }
+
+    async function syncRoomState() {
+      if (!currentPin) return;
+      const room = await dbGetRoom(currentPin);
+      if (!room) return;
+      currentRoomData = room;
+
+      // Si ya se ejecutó el sorteo, llevar a todos automáticamente a ver su resultado
+      if (room.status === 'drawn' && room.assignments && room.assignments[myPlayerId]) {
+        clearInterval(pollInterval);
+        showResultScreen(room);
+        return;
+      }
+
+      renderParticipants(room.players || {});
+    }
+
+    function renderParticipants(playersMap) {
+      const list = Object.values(playersMap).sort((a, b) => a.joinedAt - b.joinedAt);
+      document.getElementById('readyCount').textContent = list.length;
+
+      const grid = document.getElementById('participantsGrid');
+      grid.innerHTML = '';
+
+      list.forEach(p => {
+        const isMe = p.id === myPlayerId;
+        const card = document.createElement('div');
+        card.className = `bg-bosque/90 border-2 ${isMe ? 'border-rubor' : 'border-abeto'} rounded-2xl p-3 flex flex-col items-center text-center shadow-md relative`;
+
+        const avatarHtml = p.avatar && p.avatar.type === 'image'
+          ? `<img src="${p.avatar.value}" alt="${escapeHtml(p.name)}" class="w-16 h-16 rounded-full object-cover border-2 border-cereza bg-rubor" />`
+          : `<div class="w-16 h-16 rounded-full bg-rubor border-2 border-cereza flex items-center justify-center text-3xl">${(p.avatar && p.avatar.value) || '🎄'}</div>`;
+
+        card.innerHTML = `
+          ${isMe ? '<span class="absolute top-1.5 right-1.5 bg-cereza text-white text-[10px] font-bold px-2 py-0.5 rounded-full">Tú</span>' : ''}
+          ${avatarHtml}
+          <p class="font-kahoot text-sm sm:text-base text-white font-bold mt-2 truncate w-full">${escapeHtml(p.name)}</p>
+          <span class="text-[11px] text-menta font-semibold">✅ Listo</span>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function copyPin() {
+      if (!currentPin) return;
+      navigator.clipboard.writeText(currentPin).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = '✅ ¡Copiado!';
+        setTimeout(() => { btn.textContent = '📋 Copiar'; }, 2000);
+      });
+    }
+
+    // =========================================================================
+    // ALGORITMO DE SORTEO (Desarreglo / Ciclo Aleatorio Garantizado)
+    // Garantiza:
+    // 1. Nadie se toca a sí mismo (si soy Valeria, jamás me toca Valeria)
+    // 2. Nadie se repite (biyección exacta 1 a 1)
+    // 3. No falta nadie (todos dan y todos reciben exactamente 1 regalo)
+    // =========================================================================
+    async function startExchangeDraw() {
+      const errEl = document.getElementById('drawError');
+      const room = await dbGetRoom(currentPin);
+      if (!room || !room.players) return;
+
+      const players = Object.values(room.players);
+
+      if (players.length < 2) {
+        errEl.textContent = '⚠️ Se necesitan al menos 2 personas listas para hacer el intercambio.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      errEl.classList.add('hidden');
+
+      // Mezcla Fisher-Yates de los participantes
+      const shuffled = [...players];
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
+
+      // Asignación en ciclo único: shuffled[i] le regala a shuffled[(i + 1) % n]
+      // Al ser un ciclo Hamiltoniano de longitud N >= 2, es matemáticamente imposible
+      // que alguien se toque a sí mismo, que alguien se repita o que falte alguien.
+      const assignments = {};
+      for (let i = 0; i < shuffled.length; i++) {
+        const giver = shuffled[i];
+        const receiver = shuffled[(i + 1) % shuffled.length];
+        assignments[giver.id] = receiver.id;
+      }
+
+      await dbPatchRoom(currentPin, 'draw', assignments);
+      room.status = 'drawn';
+      room.assignments = assignments;
+      showResultScreen(room);
+    }
+
+    // =========================================================================
+    // PANTALLA DE RESULTADO Y REVELACIÓN
+    // =========================================================================
+    function showResultScreen(room) {
+      if (pollInterval) clearInterval(pollInterval);
+      currentRoomData = room;
+
+      const me = room.players[myPlayerId];
+      const targetId = room.assignments[myPlayerId];
+      const target = room.players[targetId];
+
+      if (!me || !target) return;
+
+      document.getElementById('myResultName').textContent = me.name;
+      document.getElementById('targetName').textContent = target.name;
+
+      if (target.avatar && target.avatar.type === 'image') {
+        document.getElementById('targetImg').src = target.avatar.value;
+        document.getElementById('targetImg').classList.remove('hidden');
+        document.getElementById('targetEmoji').classList.add('hidden');
+      } else {
+        document.getElementById('targetEmoji').textContent = (target.avatar && target.avatar.value) || '🎁';
+        document.getElementById('targetEmoji').classList.remove('hidden');
+        document.getElementById('targetImg').classList.add('hidden');
+      }
+
+      // Resetear estado de caja cerrada
+      isRevealed = false;
+      document.getElementById('giftBoxCover').classList.remove('hidden');
+      document.getElementById('targetRevealCard').classList.add('hidden');
+      document.getElementById('toggleSecretBtn').classList.add('hidden');
+
+      switchView('viewResult');
+    }
+
+    function revealTarget() {
+      isRevealed = true;
+      document.getElementById('giftBoxCover').classList.add('hidden');
+      document.getElementById('targetRevealCard').classList.remove('hidden');
+      const toggleBtn = document.getElementById('toggleSecretBtn');
+      toggleBtn.classList.remove('hidden');
+      toggleBtn.textContent = '🙈 Ocultar pantalla';
+
+      playFestiveChime();
+
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 95,
+          spread: 75,
+          origin: { y: 0.6 },
+          colors: ['#D7240C', '#9E2117', '#FFCCCB', '#D7EDD2', '#75956F']
+        });
+      }
+    }
+
+    function toggleHideTarget() {
+      const card = document.getElementById('targetRevealCard');
+      const cover = document.getElementById('giftBoxCover');
+      const btn = document.getElementById('toggleSecretBtn');
+
+      if (isRevealed) {
+        isRevealed = false;
+        card.classList.add('hidden');
+        cover.classList.remove('hidden');
+        btn.textContent = '👀 Volver a ver';
+      } else {
+        revealTarget();
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+</body>
+</html>
